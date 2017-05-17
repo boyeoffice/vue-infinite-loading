@@ -12,8 +12,8 @@
     "email": "scdzwyxst@gmail.com"
   },
   "scripts": {
-    "dev": "webpack-dev-server --inline --hot --quiet --port=8000",
-    "build": "NODE_ENV=production webpack --progress --hide-modules",
+    "dev": "node init && webpack-dev-server --inline --hot --quiet --port=8000",
+    "build": "node init && NODE_ENV=production webpack --progress --hide-modules",
     "test": "karma start --single-run",
     "lint": "eslint './src/**(vue|js)'",
     "release": "bash ./release.sh"
