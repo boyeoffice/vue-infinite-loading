@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Gh-pages of vue-infinite-loading project",
   "scripts": {
-    "dev": "webpack-dev-server --inline --hot --quiet",
-    "build": "rm -rf static/ index.html && NODE_ENV=production webpack --progress --hide-modules"
+    "dev": "node init && webpack-dev-server --inline --hot --quiet",
+    "build": "node init && rm -rf static/ index.html && NODE_ENV=production webpack --progress --hide-modules"
   },
   "dependencies": {
     "highlight.js": "^9.6.0",
