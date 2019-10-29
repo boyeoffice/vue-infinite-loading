@@ -14,8 +14,8 @@
     "email": "scdzwyxst@gmail.com"
   },
   "scripts": {
-    "dev": "webpack-dev-server --config scripts/webpack.config.js --hot --info=false --port 8000",
-    "build": "NODE_ENV=production webpack --config scripts/webpack.config.js -p --progress --hide-modules",
+    "dev": "node init && webpack-dev-server --config scripts/webpack.config.js --hot --info=false --port 8000",
+    "build": "node init && NODE_ENV=production webpack --config scripts/webpack.config.js -p --progress --hide-modules",
     "docs:dev": "vuepress dev docs",
     "docs:build": "vuepress build docs",
     "docs:deploy": "bash ./scripts/deploy_docs.sh",
